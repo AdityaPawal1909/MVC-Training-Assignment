@@ -1,0 +1,135 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="obj\Debug\net10.0\.NETCoreApp,Version=v10.0.AssemblyAttributes.cs" />
+    <Compile Include="obj\Debug\net10.0\MVCTraining.AssemblyInfo.cs" />
+    <Compile Include="obj\Debug\net10.0\MVCTraining.GlobalUsings.g.cs" />
+    <Compile Include="obj\Debug\net10.0\MVCTraining.RazorAssemblyInfo.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="bin\Debug\net10.0\appsettings.Development.json" />
+    <Content Include="bin\Debug\net10.0\appsettings.json" />
+    <Content Include="bin\Debug\net10.0\MVCTraining.deps.json" />
+    <Content Include="bin\Debug\net10.0\MVCTraining.runtimeconfig.json" />
+    <Content Include="bin\Debug\net10.0\MVCTraining.staticwebassets.endpoints.json" />
+    <Content Include="bin\Debug\net10.0\MVCTraining.staticwebassets.runtime.json" />
+    <Content Include="obj\Debug\net10.0\ApiEndpoints.json" />
+    <Content Include="obj\Debug\net10.0\MVCTraining.csproj.FileListAbsolute.txt" />
+    <Content Include="obj\Debug\net10.0\rbcswa.dswa.cache.json" />
+    <Content Include="obj\Debug\net10.0\rjimswa.dswa.cache.json" />
+    <Content Include="obj\Debug\net10.0\rjsmcshtml.dswa.cache.json" />
+    <Content Include="obj\Debug\net10.0\rjsmrazor.dswa.cache.json" />
+    <Content Include="obj\Debug\net10.0\rpswa.dswa.cache.json" />
+    <Content Include="obj\Debug\net10.0\scopedcss\bundle\MVCTraining.styles.css" />
+    <Content Include="obj\Debug\net10.0\scopedcss\projectbundle\MVCTraining.bundle.scp.css" />
+    <Content Include="obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css" />
+    <Content Include="obj\Debug\net10.0\staticwebassets.build.endpoints.json" />
+    <Content Include="obj\Debug\net10.0\staticwebassets.build.json" />
+    <Content Include="obj\Debug\net10.0\staticwebassets.development.json" />
+    <Content Include="obj\Debug\net10.0\staticwebassets.references.upToDateCheck.txt" />
+    <Content Include="obj\Debug\net10.0\staticwebassets.removed.txt" />
+    <Content Include="obj\Debug\net10.0\staticwebassets.upToDateCheck.txt" />
+    <Content Include="obj\MVCTraining.csproj.nuget.dgspec.json" />
+    <Content Include="obj\project.assets.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="bin\Debug\net10.0\MVCTraining.dll" />
+    <None Include="bin\Debug\net10.0\MVCTraining.exe" />
+    <None Include="bin\Debug\net10.0\MVCTraining.pdb" />
+    <None Include="obj\Debug\net10.0\apphost.exe" />
+    <None Include="obj\Debug\net10.0\compressed\0kxwmy24vx-{0}-ausgxo2sd3-ausgxo2sd3.gz" />
+    <None Include="obj\Debug\net10.0\compressed\0mbuxjcrgq-{0}-0i3buxo5is-0i3buxo5is.gz" />
+    <None Include="obj\Debug\net10.0\compressed\0vs52k1yrp-{0}-356vix0kms-356vix0kms.gz" />
+    <None Include="obj\Debug\net10.0\compressed\137qzdc08v-{0}-notf2xhcfb-notf2xhcfb.gz" />
+    <None Include="obj\Debug\net10.0\compressed\1e5ag3ketn-{0}-pk9g2wxc8p-pk9g2wxc8p.gz" />
+    <None Include="obj\Debug\net10.0\compressed\1ez0gvs3a9-{0}-y7v9cxd14o-y7v9cxd14o.gz" />
+    <None Include="obj\Debug\net10.0\compressed\1n2lflj3e8-{0}-37tfw0ft22-37tfw0ft22.gz" />
+    <None Include="obj\Debug\net10.0\compressed\1oibo6i4hp-{0}-6cfz1n2cew-6cfz1n2cew.gz" />
+    <None Include="obj\Debug\net10.0\compressed\2d36dewj6r-{0}-aexeepp0ev-aexeepp0ev.gz" />
+    <None Include="obj\Debug\net10.0\compressed\2k2syj7vob-{0}-muycvpuwrr-muycvpuwrr.gz" />
+    <None Include="obj\Debug\net10.0\compressed\3hi6ma3oc6-{0}-zr8i1mrdib-zr8i1mrdib.gz" />
+    <None Include="obj\Debug\net10.0\compressed\3o3tmxzst3-{0}-jd9uben2k1-jd9uben2k1.gz" />
+    <None Include="obj\Debug\net10.0\compressed\4hfg9yfvr1-{0}-d7shbmvgxk-d7shbmvgxk.gz" />
+    <None Include="obj\Debug\net10.0\compressed\4rq5h7qcjy-{0}-87fc7y1x7t-87fc7y1x7t.gz" />
+    <None Include="obj\Debug\net10.0\compressed\4up529alge-{0}-ttgo8qnofa-ttgo8qnofa.gz" />
+    <None Include="obj\Debug\net10.0\compressed\5fwrpr3qdd-{0}-61n19gt1b8-61n19gt1b8.gz" />
+    <None Include="obj\Debug\net10.0\compressed\5nzr8mwlhd-{0}-h1s4sie4z3-h1s4sie4z3.gz" />
+    <None Include="obj\Debug\net10.0\compressed\5osxlnnyqt-{0}-kbrnm935zg-kbrnm935zg.gz" />
+    <None Include="obj\Debug\net10.0\compressed\5rdnwf174j-{0}-mlv21k5csn-mlv21k5csn.gz" />
+    <None Include="obj\Debug\net10.0\compressed\668f5o01ud-{0}-mrlpezrjn3-mrlpezrjn3.gz" />
+    <None Include="obj\Debug\net10.0\compressed\6uwyqr7kfd-{0}-lcd1t2u6c8-lcd1t2u6c8.gz" />
+    <None Include="obj\Debug\net10.0\compressed\7hpaq3yqvu-{0}-iovd86k7lj-iovd86k7lj.gz" />
+    <None Include="obj\Debug\net10.0\compressed\7xz3tslfp0-{0}-s35ty4nyc5-s35ty4nyc5.gz" />
+    <None Include="obj\Debug\net10.0\compressed\9d6ztdsfds-{0}-ft3s53vfgj-ft3s53vfgj.gz" />
+    <None Include="obj\Debug\net10.0\compressed\9nr4vo6lmy-{0}-fsbi9cje9m-fsbi9cje9m.gz" />
+    <None Include="obj\Debug\net10.0\compressed\a5ekanopbc-{0}-erw9l3u2r3-erw9l3u2r3.gz" />
+    <None Include="obj\Debug\net10.0\compressed\a8cejsn8qq-{0}-83jwlth58m-83jwlth58m.gz" />
+    <None Include="obj\Debug\net10.0\compressed\af37eesael-{0}-pj5nd1wqec-pj5nd1wqec.gz" />
+    <None Include="obj\Debug\net10.0\compressed\agc2o1gqle-{0}-47otxtyo56-47otxtyo56.gz" />
+    <None Include="obj\Debug\net10.0\compressed\azruaxer3u-{0}-46ein0sx1k-46ein0sx1k.gz" />
+    <None Include="obj\Debug\net10.0\compressed\b5ae6845dh-{0}-nvvlpmu67g-nvvlpmu67g.gz" />
+    <None Include="obj\Debug\net10.0\compressed\bvtrynsaky-{0}-v0zj4ognzu-v0zj4ognzu.gz" />
+    <None Include="obj\Debug\net10.0\compressed\cg4a5sxiea-{0}-r4e9w2rdcm-r4e9w2rdcm.gz" />
+    <None Include="obj\Debug\net10.0\compressed\csvvqqpf16-{0}-k8d9w2qqmf-k8d9w2qqmf.gz" />
+    <None Include="obj\Debug\net10.0\compressed\ddw1cv0bzk-{0}-2z0ns9nrw6-2z0ns9nrw6.gz" />
+    <None Include="obj\Debug\net10.0\compressed\eipdp0lt6t-{0}-c2jlpeoesf-c2jlpeoesf.gz" />
+    <None Include="obj\Debug\net10.0\compressed\eytxd9yfbr-{0}-cosvhxvwiu-cosvhxvwiu.gz" />
+    <None Include="obj\Debug\net10.0\compressed\f6ngugpnj1-{0}-tdbxkamptv-tdbxkamptv.gz" />
+    <None Include="obj\Debug\net10.0\compressed\fbqfgjms3v-{0}-jj8uyg4cgr-jj8uyg4cgr.gz" />
+    <None Include="obj\Debug\net10.0\compressed\g3lr9qx1ik-{0}-zr8i1mrdib-zr8i1mrdib.gz" />
+    <None Include="obj\Debug\net10.0\compressed\gvglno0x1s-{0}-b9sayid5wm-b9sayid5wm.gz" />
+    <None Include="obj\Debug\net10.0\compressed\hhadj6f67d-{0}-vr1egmr9el-vr1egmr9el.gz" />
+    <None Include="obj\Debug\net10.0\compressed\ih8ese5jrn-{0}-khv3u5hwcm-khv3u5hwcm.gz" />
+    <None Include="obj\Debug\net10.0\compressed\ivew083pzv-{0}-ub07r2b239-ub07r2b239.gz" />
+    <None Include="obj\Debug\net10.0\compressed\j9itssqh3s-{0}-dxx9fxp4il-dxx9fxp4il.gz" />
+    <None Include="obj\Debug\net10.0\compressed\jkoyzt4o2a-{0}-ag7o75518u-ag7o75518u.gz" />
+    <None Include="obj\Debug\net10.0\compressed\k5yr32kyi0-{0}-b7pk76d08c-b7pk76d08c.gz" />
+    <None Include="obj\Debug\net10.0\compressed\kuxv1d6jru-{0}-rzd6atqjts-rzd6atqjts.gz" />
+    <None Include="obj\Debug\net10.0\compressed\m2z2be1mj1-{0}-63fj8s7r0e-63fj8s7r0e.gz" />
+    <None Include="obj\Debug\net10.0\compressed\mtbddha7vx-{0}-6pdc2jztkx-6pdc2jztkx.gz" />
+    <None Include="obj\Debug\net10.0\compressed\n7403ubb3t-{0}-bqjiyaj88i-bqjiyaj88i.gz" />
+    <None Include="obj\Debug\net10.0\compressed\pcgailftr2-{0}-fvhpjtyr6v-fvhpjtyr6v.gz" />
+    <None Include="obj\Debug\net10.0\compressed\ponoc97frc-{0}-493y06b0oq-493y06b0oq.gz" />
+    <None Include="obj\Debug\net10.0\compressed\q0229im5g3-{0}-06098lyss8-06098lyss8.gz" />
+    <None Include="obj\Debug\net10.0\compressed\rar6k39s50-{0}-xtxxf3hu2r-xtxxf3hu2r.gz" />
+    <None Include="obj\Debug\net10.0\compressed\rbr2f3d0cf-{0}-4v8eqarkd7-4v8eqarkd7.gz" />
+    <None Include="obj\Debug\net10.0\compressed\rm8zrup6gm-{0}-x0q3zqp4vz-x0q3zqp4vz.gz" />
+    <None Include="obj\Debug\net10.0\compressed\tcgynre4ag-{0}-lzl9nlhx6b-lzl9nlhx6b.gz" />
+    <None Include="obj\Debug\net10.0\compressed\ttw0eqw8m2-{0}-hrwsygsryq-hrwsygsryq.gz" />
+    <None Include="obj\Debug\net10.0\compressed\u2w92yihs5-{0}-c2oey78nd0-c2oey78nd0.gz" />
+    <None Include="obj\Debug\net10.0\compressed\w3ypjl7tdg-{0}-o1o13a6vjx-o1o13a6vjx.gz" />
+    <None Include="obj\Debug\net10.0\compressed\xh8caezpba-{0}-0j3bgjxly4-0j3bgjxly4.gz" />
+    <None Include="obj\Debug\net10.0\compressed\ypdfo0p1pr-{0}-ee0r1s7dh0-ee0r1s7dh0.gz" />
+    <None Include="obj\Debug\net10.0\compressed\ywlgyytor3-{0}-j5mq2jizvt-j5mq2jizvt.gz" />
+    <None Include="obj\Debug\net10.0\MVCTraining.AssemblyInfoInputs.cache" />
+    <None Include="obj\Debug\net10.0\MVCTraining.assets.cache" />
+    <None Include="obj\Debug\net10.0\MVCTraining.csproj.BuildWithSkipAnalyzers" />
+    <None Include="obj\Debug\net10.0\MVCTraining.csproj.CoreCompileInputs.cache" />
+    <None Include="obj\Debug\net10.0\MVCTraining.dll" />
+    <None Include="obj\Debug\net10.0\MVCTraining.GeneratedMSBuildEditorConfig.editorconfig" />
+    <None Include="obj\Debug\net10.0\MVCTraining.genruntimeconfig.cache" />
+    <None Include="obj\Debug\net10.0\MVCTraining.MvcApplicationPartsAssemblyInfo.cache" />
+    <None Include="obj\Debug\net10.0\MVCTraining.pdb" />
+    <None Include="obj\Debug\net10.0\MVCTraining.RazorAssemblyInfo.cache" />
+    <None Include="obj\Debug\net10.0\refint\MVCTraining.dll" />
+    <None Include="obj\Debug\net10.0\ref\MVCTraining.dll" />
+    <None Include="obj\Debug\net10.0\staticwebassets.build.json.cache" />
+    <None Include="obj\Debug\net10.0\swae.build.ex.cache" />
+    <None Include="obj\MVCTraining.csproj.nuget.g.props" />
+    <None Include="obj\MVCTraining.csproj.nuget.g.targets" />
+    <None Include="obj\project.nuget.cache" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="obj\Debug\net10.0\staticwebassets\" />
+  </ItemGroup>
+
+</Project>

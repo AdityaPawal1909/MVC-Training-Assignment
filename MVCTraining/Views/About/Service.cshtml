@@ -1,0 +1,16 @@
+@model List<MVCTraining.Models.ServiceModel>
+
+@{
+    ViewData["Title"] = "Service";
+}
+
+<h2>Our Services</h2>
+
+<ul class="list-group">
+    @foreach (var service in Model)
+    {
+        <li class="list-group-item">
+            <strong>@service.Title</strong> - @service.Description
+        </li>
+    }
+</ul>
